@@ -1,2 +1,5 @@
-# blockcastleworld
-"Privacy Policyand Terms for Block Castle World"
+# Block Castle World
+
+[Privacy Policy](privacy.html)
+
+[Terms of Service](terms.html)
